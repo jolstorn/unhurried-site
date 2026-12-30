@@ -1,0 +1,107 @@
+/* The game's own colours: its dark table, its ivory tiles, its denim accent. */
+:root {
+  --page: #1a1f29;
+  --text: #e6e7ea;
+  --muted: #9a9ea8;
+  --ivory: #f0ebe0;
+  --accent: #86b0e6;
+  --rule: #2f3746;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--page);
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 5rem;
+}
+
+.mark {
+  margin: 0 0 2.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.mark a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.mark a:hover {
+  color: var(--text);
+}
+
+h1 {
+  margin: 0;
+  color: var(--ivory);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin: 2.75rem 0 0.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ivory);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+li::marker {
+  color: var(--muted);
+}
+
+.date {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.lead {
+  margin: 2rem 0 0;
+  color: var(--ivory);
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
